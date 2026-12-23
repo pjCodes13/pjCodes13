@@ -1,6 +1,6 @@
 <p><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.jpg">
-  <img src="assets/banner.svg" width="100%" alt="Portrait on a beach at night, waves rolling behind">
+  <img src="assets/banner.svg" width="100%" alt="Portrait on a hilltop, clouds drifting over a green valley">
 </picture></p>
 
 <p><picture>
@@ -37,7 +37,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="assets/stack-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Frontend: React, Next.js, Tailwind, Motion, GSAP. Backend: Supabase, Postgres. AI and machine learning: scikit-learn, pandas, NumPy, Claude. Tools: Git, GitHub, Vercel">
+  <img src="assets/stack-light.svg" width="100%" alt="Frontend: React, Next.js, Tailwind, Motion, GSAP. Backend: Supabase, Postgres, SQL. AI and machine learning: scikit-learn, pandas, NumPy, Claude. Tools: Git, GitHub, Vercel">
 </picture></p>
 
 ### How it all connects
