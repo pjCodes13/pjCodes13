@@ -11,7 +11,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/intro-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="assets/intro-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
-  <img src="assets/intro-light.svg" width="100%" alt="Code. Break. Fix. Ship. Low-level to live site. Sleep is a background process. Role: Full-stack developer. Problem solving: DSA in C++. Status: Student, open to internships.">
+  <img src="assets/intro-light.svg" width="100%" alt="Code. Break. Fix. Ship. Low-level to live site. Hi I'm Parichit Jain. Role: Full-stack developer. Problem solving: DSA in C++. Status: Student, open to internships.">
 </picture></p>
 
 ### Languages I'm proficient in
