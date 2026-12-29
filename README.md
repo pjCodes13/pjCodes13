@@ -14,6 +14,8 @@
   <img src="assets/intro-light.svg" width="100%" alt="Hi, I'm Parichit Jain. Code. Break. Fix. Ship. Low-level to live site. Role: Full-stack developer. Problem solving: DSA in C++. Status: Student, open to internships.">
 </picture></p>
 
+<p><a href="https://parichit-jain.vercel.app"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/web-dark-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/web-light-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/web-dark.svg"><img src="assets/web-light.svg" height="44" alt="Visit my portfolio: parichit-jain.vercel.app"></picture></a></p>
+
 ### Languages I'm proficient in
 
 <p><picture>
@@ -56,6 +58,7 @@
 ### Get in touch
 
 <p>
+<a href="https://parichit-jain.vercel.app"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/web-dark-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/web-light-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/web-dark.svg"><img src="assets/web-light.svg" height="44" alt="Visit my portfolio: parichit-jain.vercel.app"></picture></a>&nbsp;
 <a href="mailto:parichitcreates@gmail.com"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/mail-dark-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/mail-light-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><img src="assets/mail-light.svg" height="44" alt="Email parichitcreates@gmail.com"></picture></a>&nbsp;
 <a href="https://www.instagram.com/jain_parichit/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/insta-dark-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/insta-light-still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/insta-dark.svg"><img src="assets/insta-light.svg" height="44" alt="Instagram @jain_parichit"></picture></a>
 </p>
